@@ -1,0 +1,5 @@
+# notes.txt content: 
+Git & GitHub Learning Notes 
+=========================== 
+ 
+Today I learned: - Git tracks changes in my project - Commits are like snapshots - GitHub is cloud storage for Git repos
