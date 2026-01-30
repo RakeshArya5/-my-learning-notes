@@ -1,0 +1,2 @@
+My Git Learning To-Do List 
+=========================== - Done: Learn what Git is - Done: Make my first commit - Pending: Connect to GitHub - Pending: Push code to cloud
