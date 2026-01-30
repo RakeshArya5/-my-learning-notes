@@ -10,3 +10,8 @@ Git & GitHub Learning Notes
 Today I learned: - Git tracks changes in my project - Commits are like snapshots - GitHub is cloud storage for Git repos 
  
 NEW: Commands I learned: - git init: Start tracking a project - git add: Prepare files for commit - git commit: Save a snapshot
+
+
+[Add this at the end] 
+ 
+Important Concepts: - Local repo: On my computer - Remote repo: On GitHub - Push: Upload changes to GitHub - Pull: Download changes from GitHub 
