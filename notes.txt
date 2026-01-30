@@ -15,3 +15,6 @@ NEW: Commands I learned: - git init: Start tracking a project - git add: Prepare
 [Add this at the end] 
  
 Important Concepts: - Local repo: On my computer - Remote repo: On GitHub - Push: Upload changes to GitHub - Pull: Download changes from GitHub 
+
+
+I am making the changes to this file from remote.
